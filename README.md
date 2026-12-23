@@ -14,7 +14,7 @@ I build AI products end to end: **MCP servers, RAG and tool calling** at the cor
 
 Now at **VeriCasa**. Before that, founding team at **Stash**, an AI developer-tools startup, where I built VS Code and JetBrains plugins with their own MCP server.
 
-Always up for open source, hackathons and early-stage startups.
+Hackathons so far: **Bolt.new** and **Solana**. Always up for the next one, open source and early-stage startups.
 
 [**Website**](https://ismail-emir.vercel.app/) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/ismailemir/) &nbsp;·&nbsp; [**Email**](mailto:ismailemirr54@gmail.com)
 
