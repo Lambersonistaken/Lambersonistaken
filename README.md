@@ -10,7 +10,7 @@
 
 ### Full-stack AI engineer in Türkiye
 
-I build AI products end to end: **MCP servers, RAG and tool calling** at the core, **Django and NestJS** behind them, **React and Next.js** in front.
+I build AI products end to end: **MCP servers, RAG and tool calling** at the core, **Django and NestJS** behind them, **React and Next.js** in front. High agency, cracked and life long student.
 
 Now at **VeriCasa**. Before that, founding team at **Stash**, an AI developer-tools startup, where I built VS Code and JetBrains plugins with their own MCP server.
 
